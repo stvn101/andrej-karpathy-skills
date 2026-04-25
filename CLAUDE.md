@@ -63,3 +63,12 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
+
+---
+
+## Maintainer note
+
+When editing the four principles in this repo, keep these three files in sync:
+- `CLAUDE.md` (this file)
+- `skills/karpathy-guidelines/SKILL.md`
+- `.cursor/rules/karpathy-guidelines.mdc`
